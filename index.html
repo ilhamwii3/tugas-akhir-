@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportZone - Layanan Olahraga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="wrapper">
+            <a href="#cabor" class="logo">SportZone</a>
+            <ul>
+                <li><a href="#cabor">Olahraga</a></li>
+                <li><a href="#booking">Booking</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CABANG OLAHRAGA -->
+    <div class="wrapper">
+        <section id="cabor">
+            <h2 class="judul">Cabang Olahraga</h2>
+            <div class="grid">
+
+                <div class="card">
+                    <img src="futsal.jpeg" alt="Futsal">
+                    <h3>Futsal</h3>
+                    <p>Lapangan indoor untuk latihan tim maupun main santai.</p>
+                </div>
+
+                <div class="card">
+                    <img src="basket.jpg" alt="Basket">
+                    <h3>Basket</h3>
+                    <p>Lapangan standar dengan ring kokoh dan pencahayaan terang.</p>
+                </div>
+
+                <div class="card">
+                    <img src="badminton.jpg" alt="Badminton">
+                    <h3>Badminton</h3>
+                    <p>Lapangan karpet dengan sewa raket dan shuttlecock.</p>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- BOOKING -->
+    <div class="wrapper">
+        <section id="booking">
+            <h2 class="judul">Booking Lapangan</h2>
+            <form id="formBooking">
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="tel" placeholder="Nomor HP" required>
+                <select required>
+                    <option value="">Pilih Olahraga</option>
+                    <option>Futsal</option>
+                    <option>Basket</option>
+                    <option>Badminton</option>
+                </select>
+                <input type="date" required>
+                <button type="submit">Booking Sekarang</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>TugasAkhir - Sport Center SMK Negeri 2 Mojokerto</p>
+        <p>Buka setiap hari</p>
+    </footer>
+
+    <script>
+        document.getElementById("formBooking").addEventListener("submit", function (e) {
+            e.preventDefault();
+            alert("Booking berhasil dikirim! Kami akan menghubungi Anda untuk konfirmasi.");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
